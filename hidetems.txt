@@ -1,1 +1,7 @@
+v1:
+
 Vial, Ashes, Coins, Bones, Bucket, Jug, Seaweed, * Seed, Grimy *, * rune, * bones, * logs, mort *, mithril *, * dragonhide, vial *, steel *, adamant *, rune *
+
+v2:
+
+Vial, Ashes, Coins, Bones, Bucket, Jug, Seaweed, * Seed, * rune, * bones, * logs, mort *, mithril *, * dragonhide, vial *, steel *, adamant *, rune *, silver *, feather, Dark totem *, Adamantite *, * ashes, black *, * ore, * string, ruby *, raw *, * talisman, * essence, grimy *
